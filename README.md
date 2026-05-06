@@ -37,20 +37,34 @@ Mobile-Store-Management-System/
 
 
 ⚙️ Installation & Setup
+
 Clone the repository:
+
 git clone https://github.com/prajwaldhobe2005-afk/Mobile-Store-Management-System.git
+
 Open the project in your IDE (NetBeans / Eclipse / VS Code)
+
 Setup database:
+
 Create a database (if required)
+
 Import .sql file (if available)
+
 Run the project:
+
 Start server / run main file
 
+
 🎯 Future Enhancements
+
 Online payment integration
+
 Advanced analytics dashboard
+
 Mobile app support
+
 Barcode scanning system
+
 
 🤝 Contribution
 
